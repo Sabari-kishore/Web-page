@@ -1,0 +1,133 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ec0bf4;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        
+        .hero {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+        url('Johannes-Vetter.jpg');
+    background-size: cover;
+    background-position: center center;
+    z-index: -1;
+    transform: scale(1);
+    transition: transform 8s ease;
+}
+
+.hero:hover .hero-bg {
+    transform: scale(1.15);
+}
+
+        @keyframes heroZoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.15); }
+        }
+
+        
+        .content {
+            text-align: center;
+            z-index: 1;
+            padding: 20px;
+            max-width: 900px;
+        }
+
+        .content h1 {
+            font-size: clamp(3rem, 10vw, 6rem);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            line-height: 0.9;
+            margin-bottom: 20px;
+            background: linear-gradient(to bottom, #04c9e7, #d7d5d5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #d9fd0b;
+            letter-spacing: 1px;
+        }
+
+        
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            font-size: 1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.3s all ease;
+        }
+
+        .btn-primary {
+            background-color: #0ddb25; 
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #ff4d5a;
+            box-shadow: 0 0 20px rgba(230, 57, 70, 0.6);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 2px solid rgb(10, 0, 0);
+            color: white;
+            background-color: rgb(232, 11, 191);
+        }
+
+        .btn-outline:hover {
+            background: rgb(249, 5, 204);
+            color: black;
+        }
+
+        
+        .stats-bar {
+            position: absolute;
+            bottom: 40px;
+            display: flex;
+            gap: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 20px 60px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-item h3 { font-size: 1.5rem; color: #f22334; }
+        .stat-item p { font-size: 0.8rem; text-transform: uppercase; color: #aaa; }
+
+        
+        @media (max-width: 768px) {
+            .stats-bar { display: none; }
+            .btn-group { flex-direction: column; }
+        }

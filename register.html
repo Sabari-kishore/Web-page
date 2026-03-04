@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated E-commerce Sections</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            padding: 40px 20px;
+        }
+
+        .records-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .record-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+
+        .record-card:hover {
+            transform: translateY(-10px) scale(1.05) !important;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+
+        .record-card h3 {
+            font-size: 2.5rem;
+            color: #6c5ce7;
+            margin-bottom: 5px;
+        }
+
+        
+        .join-club-section {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite; 
+            color: white;
+            padding: 80px 30px;
+            text-align: center;
+            border-radius: 25px;
+        }
+
+        .subscribe-form button {
+            padding: 15px 40px;
+            background-color: white;
+            color: #e73c7e;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1.1rem;
+            animation: pulse 2s infinite; 
+            transition: 0.3s;
+        }
+
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 255, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+        }
+
+        
+        .record-card:nth-child(1) { animation-delay: 0.2s; }
+        .record-card:nth-child(2) { animation-delay: 0.4s; }
+        .record-card:nth-child(3) { animation-delay: 0.6s; }
+        .record-card:nth-child(4) { animation-delay: 0.8s; }
+
+        
+        .subscribe-form {
+            margin-top: 30px;
+        }
+        .subscribe-form input {
+            padding: 15px 25px;
+            border-radius: 30px;
+            border: none;
+            width: 300px;
+            outline: none;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="records-section">
+        <div class="record-card">
+            <h3>15k</h3>
+            <p>Users</p>
+        </div>
+        <div class="record-card">
+            <h3>800+</h3>
+            <p>Products</p>
+        </div>
+        <div class="record-card">
+            <h3>100%</h3>
+            <p>Secure</p>
+        </div>
+        <div class="record-card">
+            <h3>24/7</h3>
+            <p>Support</p>
+        </div>
+    </div>
+
+    <div class="join-club-section">
+        <h2>Join Our Elite Club</h2>
+        <p>Experience the magic of modern shopping</p>
+        <form class="subscribe-form">
+            <input type="text" placeholder="Your record">
+            <button type="submit">Join Now</button>
+        </form>
+    </div>
+
+</body>
+</html>

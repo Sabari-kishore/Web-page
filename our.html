@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javelin Pro Records</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1927a7, #b260d5, #f200ff); /* Dark Sports Theme */
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            padding: 50px 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .header-section {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        
+        .main-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem;
+            letter-spacing: 5px;
+            background: linear-gradient(to right, #ff2c06, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 5px #04f4d4); }
+            to { filter: drop-shadow(0 0 20px #f404e4); }
+        }
+
+    
+        .records-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        
+        .record-card {
+            background: rgba(237, 245, 1, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(236, 4, 4, 0.1);
+            padding: 25px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            animation: slideUp 0.6s ease forwards;
+            opacity: 0;
+        }
+
+        .record-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #f39c12;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+        }
+
+        .record-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            transition: 0.5s;
+        }
+
+        .record-card:hover::before {
+            left: 100%;
+        }
+
+        .player-info h3 {
+            font-size: 1.2rem;
+            color: #f40808;
+            margin-bottom: 5px;
+        }
+
+        .player-info p {
+            font-size: 0.8rem;
+            color: #0a0a0a;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+    
+        .meter-box {
+            text-align: right;
+        }
+
+        .meter-value {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            color: #ffffff;
+            display: block;
+        }
+
+        .unit {
+            font-size: 0.9rem;
+            color: #4000ff;
+        }
+
+
+        .record-card:nth-child(1) { animation-delay: 0.1s; }
+        .record-card:nth-child(2) { animation-delay: 0.2s; }
+        .record-card:nth-child(3) { animation-delay: 0.3s; }
+        .record-card:nth-child(4) { animation-delay: 0.4s; }
+        .record-card:nth-child(5) { animation-delay: 0.5s; }
+        .record-card:nth-child(6) { animation-delay: 0.6s; }
+        .record-card:nth-child(7) { animation-delay: 0.7s; }
+        .record-card:nth-child(8) { animation-delay: 0.8s; }
+        .record-card:nth-child(9) { animation-delay: 0.9s; }
+        .record-card:nth-child(10) { animation-delay: 1s; }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .main-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-section">
+            <h1 class="main-title">OUR RECORDS</h1>
+            <p style="margin-top: 10px; color: #ccc;">Elite Javelin Throw Performances</p>
+        </div>
+
+        <div class="records-grid">
+            <div class="record-card">
+                <div class="player-info">
+                    <p>WR Holder</p>
+                    <h3>Jan Železný</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">98.48</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Gold Medalist</p>
+                    <h3>Neeraj Chopra</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">89.94</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Champion</p>
+                    <h3>Johannes Vetter</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">97.76</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Finalist</p>
+                    <h3>Arshad Nadeem</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">92.97</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Pro Thrower</p>
+                    <h3>Thomas Röhler</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">93.90</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Legend</p>
+                    <h3>Aki Parviainen</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">93.09</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Elite</p>
+                    <h3>Anderson Peters</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">93.07</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Champion</p>
+                    <h3>Julius Yego</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">92.72</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Top Rank</p>
+                    <h3>Jakub Vadlejch</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">90.88</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <div class="player-info">
+                    <p>Veteran</p>
+                    <h3>Tero Pitkämäki</h3>
+                </div>
+                <div class="meter-box">
+                    <span class="meter-value">91.53</span>
+                    <span class="unit">METERS</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
